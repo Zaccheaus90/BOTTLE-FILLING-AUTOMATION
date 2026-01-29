@@ -1,0 +1,21 @@
+FS400A G1, Water Flow Meter
+
+Link to CAD files:
+https://grabcad.com/library/fs400a-g1-water-flow-meter-2
+
+#FS400AG1 #water #flowmeter #flow #meter #Solidworks #CAD
+
+Flow range:1-60L/min
+Interior diameter: 20mm (0.81")
+Maximum current: 15 mA(DC 5V)
+Working voltage range: DC 4.5-18 V
+Load capacity: 10 mA(DC 5V)
+Operating Temp: 80°C
+Operating humidity:35%-90%RH
+Water pressure < 1.20 Mpa
+Flow = 4.8 * units of flow (L / min) * time (seconds)
+
+"Water flow sensors consists of magnetic core, rotating impeller, external casing and a hall-effect sensor. When water flows through the rotor, the rotor turns which activates the magnetic core. The hall-effect sensor outputs the corresponding pulse signals, users can get the flow speed via detecting the pulse. It is suitable to detect flow."
+
+https://bit.ly/2WTlgdr
+https://www.amazon.com/Fafeicy-Plastic-Flowmeter-Dispenser-Interface/dp/B08PBY1BGT
